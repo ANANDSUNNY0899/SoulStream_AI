@@ -1,6 +1,10 @@
 # 🌊 SoulStream AI: The Creator's Sanctuary
 
-SoulStream AI is a high-end, automated content manifestation platform designed for spiritual, psychological, and technical creators. It streamlines the creation of high-impact Instagram Reels and YouTube Shorts by combining cinematic AI-generated backgrounds with high-fidelity AI voiceovers.
+![SoulStream AI Hero](https://picsum.photos/seed/soulstream-manifest/1200/400?blur=1)
+
+> **Manifest your vision.** SoulStream AI is a high-end, automated content manifestation platform designed for spiritual, psychological, and technical creators.
+
+[![Star on GitHub](https://img.shields.io/badge/⭐-Star%20on%20GitHub-yellow?style=for-the-badge)](https://github.com)
 
 ## ✨ Core Features
 
@@ -10,6 +14,14 @@ SoulStream AI is a high-end, automated content manifestation platform designed f
 - **Automated Merging**: One-click integration of visual manifestations and vocal narrations into a single, ready-to-post video.
 - **Creator's Library**: Save and manage your manifested visions in a personal library.
 - **Visual Vibes**: Choose from curated aesthetic profiles like *Ethereal*, *Cinematic*, *Minimalist*, *Cyberpunk*, and *Nature*.
+
+## 🎨 Visual Preview
+
+| Cinematic Manifestation | Creator's Studio |
+| :---: | :---: |
+| ![Manifestation](https://picsum.photos/seed/soul-manifest/600/800) | ![Studio](https://picsum.photos/seed/soul-studio/600/800) |
+
+*The SoulStream interface features a refined "Warm Organic" aesthetic, combining soft earth tones with high-end cinematic visuals.*
 
 ## 🛠️ Technical Architecture
 
